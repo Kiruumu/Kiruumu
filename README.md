@@ -21,6 +21,10 @@ I build websites, Telegram bots and things that help people in Kyiv.
 - **KyivGlaz**: a Telegram bot with Kyiv news and air-raid alerts
 - **[kiruumu.github.io](https://kiruumu.github.io)**: my personal website
 
+### 📫 Find me
+- 🌐 Website: [kiruumu.github.io](https://kiruumu.github.io)
+- 💼 Open to front-end work
+
 <div align="center">
 
 ### 📊 Stats
