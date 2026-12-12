@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Max;Front-end+developer+%C2%B7+4%2B+years;I+build+websites+and+Telegram+bots;From+Ukraine+%F0%9F%87%BA%F0%9F%87%A6" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Max;Front-end+developer+%C2%B7+4%2B+years;Websites+%26+Telegram+bots;From+Ukraine+%F0%9F%87%BA%F0%9F%87%A6" alt="Typing SVG" />
 
 Front-end developer from Ukraine 🇺🇦 with 4+ years of experience.
 I build websites, Telegram bots and things that help people in Kyiv.
@@ -30,7 +30,7 @@ I build websites, Telegram bots and things that help people in Kyiv.
 
 <img src="https://streak-stats.demolab.com?user=Kiruumu&theme=tokyonight&hide_border=true" />
 
-### 🐍
+### 🐍 Watch the snake eat my contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kiruumu/Kiruumu/output/github-snake-dark.svg" />
