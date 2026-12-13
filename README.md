@@ -18,7 +18,7 @@ I build websites, Telegram bots, to make life easy.
 </div>
 
 ### 🚀 What I'm working on
-- **KyivGlaz**: a Telegram bot with Kyiv news and air-raid alerts
+- **[KyivGlaz](https://t.me/kievskiyglas)**: a Telegram bot with Kyiv news and air-raid alerts
 - **[kiruumu.github.io](https://kiruumu.github.io)**: my personal website
 
 ### 📫 Find me
